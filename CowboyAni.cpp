@@ -80,7 +80,7 @@ void Cowboy::dispCowboy()
     gotoXY(getX(), getY());
     setXY(getX(), getY() + 1);
 
-    cout << "   /_\\  /_\\ ";
+    cout << "   /_\\  /_\\ JRO ";
     gotoXY(getX(), getY());
     setXY(getX(), getY() + 1);
 }
@@ -96,7 +96,7 @@ void Cowboy::playAnimation()
 
     setXY(22, 3);
     string display = "HOUNTY BUNTER!";
-    string displayM = "!RETNUB YTNUOH";
+    // string displayM = "!RETNUB YTNUOH";
     for (int i = 0; i <= display.length(); i++)
     {
         gotoXY(getX(), getY());
