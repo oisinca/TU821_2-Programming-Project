@@ -1,12 +1,6 @@
--Last updated: 30/10/2026
+-Last updated: 11/12/2026
 
-Doill & Jack:
-when reading the code, start from main.cpp, and go from there. Ill leave comments of where to go
-
-This is a RPG we are making for our Programming project. 
+This is a text based cowboy bounty hunter themed RPG we made for our Programming project. 
+Contains a few minigames, some visual animations, a baseline story and a couple paths to take.
 Run game.exe to play.
 
-Added: 
-     Intro, basic weaponry and characteristics, some dialogue, intro to bar sequence, areas to branch off.
-
-Not yet completed
