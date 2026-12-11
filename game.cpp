@@ -12,7 +12,9 @@
 using namespace std;
 // if you wanna look at the headers for each section
 // look at the name of the .cpp, and find its corresponding .h file,
-// they are in the same folder as the .cpp files
+// they are in the same folder as the .cpp files -OC
+
+//DKim
 
 bool Game::Initl() // runs the game
 {
@@ -87,7 +89,7 @@ void Game::Draw()
     {
         Narrative nar;
         Cowboy cow;
-        // cout << "****HOUNTY BUNTER****\n\n";
+        // cout << "****HOUNTY BUNTER****\n\n"; //old now use animation -oc
         cow.dispCowboy();
         cow.playAnimation();
         nar.cont_clr();
@@ -96,7 +98,7 @@ void Game::Draw()
              << "(2) Instructions\n"
              << "(3) Settings\n"
              << "(4) Exit\n";
-        // use 0 to skip to a developer part
+        // use 0 to skip to a developer part -OC
     }
     else if (currentState == Play) // once character selected??
     {
@@ -174,7 +176,7 @@ void Game::Draw()
     }
     else if (currentState == DEVSKIPPER)
     {
-        // put place to skip to with developer mode here
+        // put place to skip to with developer mode here -OC
         Inventory inventory;
         devSkip(plr, inventory);
     }
@@ -251,6 +253,8 @@ void Game::devSkip(Player &player, Inventory &inv)
     // player.saveState(inventory);
     // HeadsOrTails play;
     // play.gamble(inv, player); // check with oisin whats needed here
+
+    //Why didnt we use this in the demo ;-; -OC
 }
 
 Game::Game()

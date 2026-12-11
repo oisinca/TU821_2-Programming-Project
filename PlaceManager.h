@@ -4,6 +4,8 @@
 #include "narrative.h"
 using namespace std;
 
+//DKim
+
 // placeManager class stores and manages all locations
 // and allows locations to be retrieved
 

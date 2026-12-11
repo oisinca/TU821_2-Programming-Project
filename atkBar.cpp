@@ -1,6 +1,7 @@
 #include "AtkBar.h"
 
-// oc
+//OCarroll
+
 bool AtkBar::initAttkBar()
 {
     setConsoleCursorVisible(false);

@@ -1,5 +1,7 @@
 #include "PlaceManager.h"
 
+//DKim
+
 PlaceManager::PlaceManager()
 {
 }

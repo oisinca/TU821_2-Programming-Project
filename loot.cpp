@@ -6,7 +6,7 @@
 #include "Player.h"
 #include "narrative.h"
 
-// oc
+//OCarroll
 
 Loot::~Loot()
 {

@@ -9,7 +9,7 @@
 #include "Shootout.h"
 #include "Player.h"
 
-
+//JWalters
 bool Shootout::shootoutGame(Inventory &inv)
 {
     HANDLE handle = GetStdHandle(STD_OUTPUT_HANDLE);
@@ -23,7 +23,8 @@ bool Shootout::shootoutGame(Inventory &inv)
     bool rtn;
 
     nar.typingText("Reaction test\n\n", 1);
-    nar.typingText("Press space to start", 1);
+    // nar.typingText("Press space to start", 1);
+    nar.typingText("Shoot your gun as fast as possible by hitting space as soon as you see go!",1);
     nar.cont_clr();
 
     // _getch();

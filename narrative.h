@@ -6,6 +6,7 @@
 class Inventory;
 class Player;
 
+//DKim
 class Narrative
 {
 private:

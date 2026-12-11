@@ -12,6 +12,8 @@
 
 using namespace std;
 
+//DKim
+
 Narrative::Narrative() {}
 
 Narrative::~Narrative() {}

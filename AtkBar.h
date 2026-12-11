@@ -4,7 +4,8 @@
 #include <windows.h>
 #include <conio.h>
 
-// oc
+//OCarroll
+
 class AtkBar
 {
 private:

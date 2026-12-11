@@ -1,6 +1,9 @@
 #include "HeadsOrTails.h"
 #include "narrative.h"
 #include "tiers.h"
+
+//OCarroll
+
 string HeadsOrTails::flipAnimate()
 {
     HANDLE handle = GetStdHandle(STD_OUTPUT_HANDLE);

@@ -7,7 +7,7 @@
 #include "place.h"
 
 using namespace std;
-
+//OCarroll
 const int MAXGARRAY = 16; // number can change idk how many guns we will need.
 
 class Inventory;

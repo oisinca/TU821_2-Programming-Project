@@ -8,6 +8,7 @@ using namespace std;
 
 // inventory is used through a reference by Loot.
 class Inventory;
+//OCarroll
 
 class Loot
 {

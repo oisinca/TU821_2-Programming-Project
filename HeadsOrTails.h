@@ -24,6 +24,9 @@
 //   would generate randint(1,2), 1=heads, 2=tails
 //   Animation: _ -> \ -> | - > / - > _
 
+
+//OCarroll
+
 class HeadsOrTails
 {
 
